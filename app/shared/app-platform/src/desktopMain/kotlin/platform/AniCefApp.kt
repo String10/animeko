@@ -142,7 +142,7 @@ object AniCefApp {
             "--autoplay-policy=no-user-gesture-required",
         )
 
-        CefLog.init(jcefConfig.cefSettings)
+        CefLog.init(jcefConfig.cefSettings.log_file, jcefConfig.cefSettings.log_severity)
         CefApp.startup(jcefConfig.appArgs)
         return CefApp.getInstance(jcefConfig.appArgs, jcefConfig.cefSettings)
     }
